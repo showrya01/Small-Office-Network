@@ -244,32 +244,3 @@ show ip dhcp pool
 
 **Verified in the lab:** VLAN assignments, trunk, router subinterfaces, six DHCP leases, ACL rules, DNS lookup, and the portal opening by domain name. Same-VLAN communication and inter-VLAN routing were also tested before ACL application.
 
-**Still to verify before describing every feature as complete:**
-
-- After ACL application, test HR-to-IT and Finance-to-IT access, and IT-to-HR and IT-to-Finance access.
-- Confirm HR-to-Finance and Finance-to-HR remain blocked.
-- Complete an FTP login, directory listing, upload and download test; file transfer was not fully confirmed in the captured evidence.
-- Remove the obsolete DHCP pool `It` if it remains, then update the DHCP pool screenshot.
-- Save and reopen the final `.pkt` file and repeat the key tests.
-
-## 9. GitHub files
-
-Recommended repository contents:
-
-```text
-Small-Office-Network/
-├── README.md
-├── Small-Office-Network.pkt
-└── images/
-    ├── 01-topology.webp
-    ├── 02-vlans.png
-    ├── 03-trunk.png
-    ├── 04-router-interfaces.png
-    ├── 05a-dhcp-bindings.png
-    ├── 05b-dhcp-pools.png
-    ├── 06-acl.png
-    ├── 07-dns-lookup.png
-    └── 08-company-portal.webp
-```
-
-Upload the `.pkt` file after saving your final Packet Tracer lab. Screenshots are supporting evidence; the `.pkt` file lets others open the network themselves.
